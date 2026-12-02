@@ -1,4 +1,54 @@
 <svg width="900" height="168" viewBox="0 0 900 168" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Leaves-Guardian Modular Architecture - Dark">
+  <defs>
+    <style>
+      @keyframes flowDash {
+        to { stroke-dashoffset: -16; }
+      }
+      @keyframes packetHop1 {
+        0%, 12% { transform: translateX(0px); opacity: 0; }
+        16% { opacity: 1; }
+        34% { transform: translateX(30px); opacity: 1; }
+        38%, 100% { transform: translateX(30px); opacity: 0; }
+      }
+      @keyframes packetHop2 {
+        0%, 48% { transform: translateX(0px); opacity: 0; }
+        52% { opacity: 1; }
+        70% { transform: translateX(30px); opacity: 1; }
+        74%, 100% { transform: translateX(30px); opacity: 0; }
+      }
+      @keyframes stage1Bar {
+        0%, 22% { fill: #3FB950; }
+        28%, 94% { fill: #30363D; }
+        100% { fill: #3FB950; }
+      }
+      @keyframes stage2Bar {
+        0%, 28% { fill: #30363D; }
+        34%, 56% { fill: #3FB950; }
+        62%, 100% { fill: #30363D; }
+      }
+      @keyframes stage3Bar {
+        0%, 64% { fill: #30363D; }
+        70%, 92% { fill: #3FB950; }
+        98%, 100% { fill: #30363D; }
+      }
+      .flow-line {
+        stroke-dasharray: 4 4;
+        animation: flowDash 1.2s linear infinite;
+      }
+      .packet-1 { animation: packetHop1 4.2s ease-in-out infinite; }
+      .packet-2 { animation: packetHop2 4.2s ease-in-out infinite; }
+      .bar-1 { animation: stage1Bar 4.2s linear infinite; }
+      .bar-2 { animation: stage2Bar 4.2s linear infinite; }
+      .bar-3 { animation: stage3Bar 4.2s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .flow-line, .packet-1, .packet-2, .bar-1, .bar-2, .bar-3 {
+          animation: none;
+        }
+        .packet-1, .packet-2 { opacity: 0; }
+      }
+    </style>
+  </defs>
+
   <text x="0" y="16" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
     Leaves-Guardian modular wrapper architecture (Node.js ESM)
   </text>
@@ -6,7 +56,7 @@
   <!-- Stage 1 -->
   <g transform="translate(0, 30)">
     <rect x="0.5" y="0.5" width="246" height="128" fill="#161B22" stroke="#30363D"/>
-    <rect x="0" y="0" width="247" height="3" fill="#3FB950"/>
+    <rect x="0" y="0" width="247" height="3" fill="#3FB950" class="bar-1"/>
     <text x="16" y="28" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">1. LeavesClient</text>
     <line x1="16" y1="39" x2="230" y2="39" stroke="#30363D"/>
     <text x="16" y="61" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">ConnectionManager</text>
@@ -15,13 +65,14 @@
   </g>
 
   <!-- Connector 1 -> 2 -->
-  <line x1="247" y1="94" x2="281" y2="94" stroke="#9CA3AF" stroke-width="1.5"/>
-  <path d="M276 89L282 94L276 99" stroke="#9CA3AF" stroke-width="1.5" fill="none"/>
+  <line x1="247" y1="94" x2="281" y2="94" stroke="#9CA3AF" stroke-width="1.5" class="flow-line"/>
+  <path d="M276 89L282 94L276 99" stroke="#F0F6FC" stroke-width="1.5" fill="none"/>
+  <rect x="247" y="91" width="6" height="6" fill="#3FB950" class="packet-1"/>
 
   <!-- Stage 2 -->
   <g transform="translate(284, 30)">
     <rect x="0.5" y="0.5" width="286" height="128" fill="#0D1117" stroke="#30363D"/>
-    <rect x="0" y="0" width="287" height="2" fill="#F0F6FC"/>
+    <rect x="0" y="0" width="287" height="3" fill="#30363D" class="bar-2"/>
     <text x="16" y="28" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">2. Session &amp; Pipeline</text>
     <line x1="16" y1="39" x2="270" y2="39" stroke="#30363D"/>
     <text x="16" y="61" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">LeavesSession (Auth &amp; Lock)</text>
@@ -30,13 +81,14 @@
   </g>
 
   <!-- Connector 2 -> 3 -->
-  <line x1="571" y1="94" x2="605" y2="94" stroke="#9CA3AF" stroke-width="1.5"/>
-  <path d="M600 89L606 94L600 99" stroke="#9CA3AF" stroke-width="1.5" fill="none"/>
+  <line x1="571" y1="94" x2="605" y2="94" stroke="#9CA3AF" stroke-width="1.5" class="flow-line"/>
+  <path d="M600 89L606 94L600 99" stroke="#F0F6FC" stroke-width="1.5" fill="none"/>
+  <rect x="571" y="91" width="6" height="6" fill="#3FB950" class="packet-2"/>
 
   <!-- Stage 3 -->
   <g transform="translate(608, 30)">
     <rect x="0.5" y="0.5" width="291" height="128" fill="#161B22" stroke="#30363D"/>
-    <rect x="0" y="0" width="292" height="2" fill="#F0F6FC"/>
+    <rect x="0" y="0" width="292" height="3" fill="#30363D" class="bar-3"/>
     <text x="16" y="28" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="700">3. Baileys Transport</text>
     <line x1="16" y1="39" x2="275" y2="39" stroke="#30363D"/>
     <text x="16" y="61" fill="#E6EDF3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">@whiskeysockets/baileys</text>
