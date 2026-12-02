@@ -77,9 +77,9 @@ I build fast, reliable software across overlapping domains:
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
-    <img src="./assets/activity-light.svg" alt="Contribution Activity Grid" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ziakholder/ziakholder/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ziakholder/ziakholder/output/github-contribution-grid-snake.svg" />
+    <img src="https://raw.githubusercontent.com/ziakholder/ziakholder/output/github-contribution-grid-snake.svg" alt="ziakholder GitHub Contribution Snake" width="100%" />
   </picture>
 </div>
 
