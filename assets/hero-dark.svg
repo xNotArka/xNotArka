@@ -1,50 +1,80 @@
-<svg width="900" height="206" viewBox="0 0 900 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="xNotArka Profile Hero - Dark">
+<svg width="900" height="244" viewBox="0 0 900 244" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="xNotArka Editorial Masthead - Dark">
   <defs>
-    <linearGradient id="hero-bg-d" x1="0" y1="0" x2="900" y2="206" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B221C"/>
-      <stop offset="50%" stop-color="#0F352B"/>
-      <stop offset="100%" stop-color="#0B1D1B"/>
-    </linearGradient>
-    <linearGradient id="wave-d" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.14"/>
-      <stop offset="50%" stop-color="#3FB950" stop-opacity="0.38"/>
-      <stop offset="100%" stop-color="#3FB950" stop-opacity="0.14"/>
-    </linearGradient>
-    <clipPath id="hero-clip-d">
-      <rect x="0.5" y="0.5" width="899" height="205" rx="12"/>
+    <clipPath id="rule-clip-d">
+      <rect x="36" y="196" width="504" height="2"/>
     </clipPath>
     <style>
-      @keyframes traceSlide {
-        0% { transform: translateX(-160px); opacity: 0; }
-        20% { opacity: 1; }
-        80% { opacity: 1; }
-        100% { transform: translateX(300px); opacity: 0; }
+      @keyframes editorialTrace {
+        0% { transform: translateX(-120px); opacity: 0; }
+        15% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { transform: translateX(520px); opacity: 0; }
       }
-      .trace-bar { animation: traceSlide 4.5s ease-in-out infinite; }
+      .trace-rule { animation: editorialTrace 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .trace-bar { animation: none; opacity: 0; }
+        .trace-rule { animation: none; opacity: 0; }
       }
     </style>
   </defs>
 
-  <g clip-path="url(#hero-clip-d)">
-    <rect x="0" y="0" width="900" height="206" fill="url(#hero-bg-d)"/>
-    <path d="M0 156 C 210 198, 430 128, 660 168 C 770 186, 845 170, 900 154 L 900 206 L 0 206 Z" fill="#081713" opacity="0.75"/>
-    <path d="M0 166 C 240 136, 490 196, 720 156 C 810 140, 865 152, 900 162 L 900 206 L 0 206 Z" fill="url(#wave-d)"/>
+  <!-- Quiet neutral surface steps & subtle hairlines -->
+  <rect x="0.5" y="0.5" width="899" height="243" rx="8" fill="#0D1117" stroke="#30363D"/>
+  <path d="M580 1 H892 C896.142 1 899.5 4.35786 899.5 8.5 V235.5 C899.5 239.642 896.142 243 892 243 H580 V1 Z" fill="#161B22"/>
+  <line x1="580" y1="1" x2="580" y2="243" stroke="#30363D"/>
 
-    <text x="450" y="84" text-anchor="middle" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.025em">
-      xNotArka
-    </text>
+  <!-- Left Editorial Typography (3-font pairing) -->
+  <text x="36" y="42" fill="#8B949E" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-size="12" font-weight="500">
+    @ziakholder &#183; Indonesia (UTC+7)
+  </text>
 
-    <rect x="350" y="98" width="200" height="2" rx="1" fill="#3FB950" opacity="0.35"/>
-    <rect x="350" y="98" width="76" height="2" rx="1" fill="#7EE787" class="trace-bar"/>
+  <text x="36" y="106" fill="#F0F6FC" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="400" letter-spacing="-0.025em">
+    xNotArka
+  </text>
 
-    <text x="450" y="128" text-anchor="middle" fill="#E6EDF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
-      Full-Stack Web &#183; REST APIs &#183; Automation Systems
-    </text>
-    <text x="450" y="152" text-anchor="middle" fill="#9AE6B4" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
-      @ziakholder &#183; Indonesia (UTC+7) &#183; Bahasa Indonesia &amp; English
+  <text x="38" y="138" fill="#3FB950" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-style="italic">
+    Web systems, APIs, and real-time tooling
+  </text>
+
+  <text x="36" y="172" fill="#C9D1D9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="400">
+    Membangun aplikasi web, REST API, aplikasi desktop, dan sistem otomasi.
+  </text>
+
+  <rect x="36" y="196" width="504" height="1" fill="#30363D"/>
+  <g clip-path="url(#rule-clip-d)">
+    <rect x="36" y="196" width="96" height="2" fill="#3FB950" class="trace-rule"/>
+  </g>
+
+  <text x="36" y="220" fill="#8B949E" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-size="11.5">
+    Bahasa Indonesia &amp; English &#183; Open for collaboration
+  </text>
+
+  <!-- Right Index Column -->
+  <g transform="translate(612, 34)">
+    <rect x="0.5" y="0.5" width="32" height="32" rx="4" fill="#0D1117" stroke="#30363D"/>
+    <path d="M10 23 L23 10" stroke="#3FB950" stroke-width="2" stroke-linecap="square"/>
+    <path d="M10 10 H16 M17 23 H23" stroke="#F0F6FC" stroke-width="1.5" stroke-linecap="square"/>
+    <text x="46" y="15" fill="#F0F6FC" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-style="italic">Profile index</text>
+    <text x="46" y="30" fill="#8B949E" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-size="11">GitHub since Oct 2021</text>
+
+    <line x1="0" y1="50" x2="256" y2="50" stroke="#30363D"/>
+
+    <g font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-size="11.5">
+      <text x="0" y="76" fill="#8B949E">focus</text>
+      <text x="256" y="76" text-anchor="end" fill="#F0F6FC" font-weight="500">Web, Desktop &amp; APIs</text>
+
+      <text x="0" y="106" fill="#8B949E">languages</text>
+      <text x="256" y="106" text-anchor="end" fill="#F0F6FC" font-weight="500">TS, JS, PHP, Rust, Java</text>
+
+      <text x="0" y="136" fill="#8B949E">frameworks</text>
+      <text x="256" y="136" text-anchor="end" fill="#F0F6FC" font-weight="500">Next.js, Tauri, Laravel</text>
+
+      <text x="0" y="166" fill="#8B949E">public repo</text>
+      <text x="256" y="166" text-anchor="end" fill="#3FB950" font-weight="600">Leaves-Guardian</text>
+    </g>
+
+    <line x1="0" y1="184" x2="256" y2="184" stroke="#30363D"/>
+    <text x="0" y="202" fill="#8B949E" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-size="11">
+      Rank B &#183; 66 commits &#183; 11 repos
     </text>
   </g>
-  <rect x="0.5" y="0.5" width="899" height="205" rx="12" stroke="#1E4638"/>
 </svg>

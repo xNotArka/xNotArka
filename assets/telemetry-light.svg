@@ -1,107 +1,103 @@
-<svg width="900" height="200" viewBox="0 0 900 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="xNotArka GitHub Telemetry - Light">
+<svg width="900" height="214" viewBox="0 0 900 214" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="xNotArka GitHub Telemetry and Ranking - Light">
   <defs>
     <clipPath id="tel-bar-l">
-      <rect x="546" y="64" width="328" height="9" rx="4.5"/>
+      <rect x="546" y="64" width="328" height="8" rx="4"/>
     </clipPath>
     <style>
       @keyframes ringFill {
         0% { stroke-dashoffset: 264; }
-        100% { stroke-dashoffset: 2; }
+        100% { stroke-dashoffset: 66; }
       }
       @keyframes barSlide {
         0% { transform: scaleX(0); }
         100% { transform: scaleX(1); }
       }
-      @keyframes barGlint {
-        0% { transform: translateX(-60px); opacity: 0; }
-        20% { opacity: 0.35; }
-        80% { opacity: 0.35; }
-        100% { transform: translateX(350px); opacity: 0; }
-      }
       .ring-prog {
         stroke-dasharray: 264;
-        transform-origin: 450px 100px;
+        transform-origin: 436px 96px;
         transform: rotate(-90deg);
-        animation: ringFill 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        animation: ringFill 1.1s cubic-bezier(0.22, 1, 0.36, 1) forwards;
       }
       .lang-bars {
         transform-origin: 546px 64px;
         animation: barSlide 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
       }
-      .lang-glint { animation: barGlint 5s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .ring-prog, .lang-bars, .lang-glint { animation: none; }
-        .ring-prog { stroke-dashoffset: 2; }
-        .lang-glint { opacity: 0; }
+        .ring-prog, .lang-bars { animation: none; }
+        .ring-prog { stroke-dashoffset: 66; }
       }
     </style>
   </defs>
 
-  <rect x="0.5" y="0.5" width="899" height="199" rx="10" fill="#FFFFFF" stroke="#D0D7DE"/>
+  <rect x="0.5" y="0.5" width="899" height="213" rx="8" fill="#FFFFFF" stroke="#D0D7DE"/>
 
   <!-- Left: Account Telemetry -->
-  <text x="28" y="34" fill="#1A7F37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">
-    xNotArka GitHub Telemetry
+  <text x="28" y="34" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="400">
+    GitHub Telemetry
   </text>
 
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
-    <text x="28" y="66" fill="#4B5563">Public Repositories</text>
-    <text x="320" y="66" text-anchor="end" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="700">11</text>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.5">
+    <text x="28" y="66" fill="#4B5563">Public Commits</text>
+    <text x="320" y="66" text-anchor="end" fill="#111111" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-weight="600">66</text>
 
-    <text x="28" y="92" fill="#4B5563">Original Repositories</text>
-    <text x="320" y="92" text-anchor="end" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="700">10</text>
+    <text x="28" y="92" fill="#4B5563">Public Repositories</text>
+    <text x="320" y="92" text-anchor="end" fill="#111111" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-weight="600">11 (10 original)</text>
 
     <text x="28" y="118" fill="#4B5563">Public Stars</text>
-    <text x="320" y="118" text-anchor="end" fill="#1A7F37" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="700">2</text>
+    <text x="320" y="118" text-anchor="end" fill="#1A7F37" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-weight="600">2</text>
 
-    <text x="28" y="144" fill="#4B5563">Member Since</text>
-    <text x="320" y="144" text-anchor="end" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="700">Oct 2021</text>
+    <text x="28" y="144" fill="#4B5563">Issues &amp; PRs</text>
+    <text x="320" y="144" text-anchor="end" fill="#111111" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-weight="600">1</text>
 
-    <text x="28" y="170" fill="#4B5563">Tracked Public Code</text>
-    <text x="320" y="170" text-anchor="end" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="700">691.2 KB</text>
+    <text x="28" y="170" fill="#4B5563">Member Since</text>
+    <text x="320" y="170" text-anchor="end" fill="#111111" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-weight="600">Oct 2021</text>
   </g>
 
-  <line x1="354" y1="26" x2="354" y2="174" stroke="#D0D7DE"/>
+  <line x1="354" y1="24" x2="354" y2="190" stroke="#D0D7DE"/>
 
-  <!-- Center: Ring Indicator -->
-  <circle cx="436" cy="100" r="42" stroke="#EBEDF0" stroke-width="7"/>
-  <circle cx="436" cy="100" r="42" stroke="#1A7F37" stroke-width="7" stroke-linecap="round" class="ring-prog" style="transform-origin: 436px 100px;"/>
-  <text x="436" y="98" text-anchor="middle" fill="#111111" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">99.5%</text>
-  <text x="436" y="116" text-anchor="middle" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">JS Public</text>
+  <!-- Center: Profile Rank Ring -->
+  <circle cx="436" cy="96" r="42" stroke="#EBEDF0" stroke-width="6"/>
+  <circle cx="436" cy="96" r="42" stroke="#1A7F37" stroke-width="6" stroke-linecap="round" class="ring-prog"/>
+  <text x="436" y="103" text-anchor="middle" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-style="italic">B</text>
+  <text x="436" y="158" text-anchor="middle" fill="#111111" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600">Activity Rank</text>
+  <text x="436" y="175" text-anchor="middle" fill="#57606A" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-size="10.5">66 commits &#183; 11 repos</text>
 
-  <line x1="518" y1="26" x2="518" y2="174" stroke="#D0D7DE"/>
+  <line x1="518" y1="24" x2="518" y2="190" stroke="#D0D7DE"/>
 
-  <!-- Right: Most Used Languages -->
-  <text x="546" y="34" fill="#1A7F37" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">
-    Most Used Languages
+  <!-- Right: Ranked Language Breakdown -->
+  <text x="546" y="34" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="400">
+    Language Ranking (Public)
   </text>
 
-  <rect x="546" y="64" width="328" height="9" rx="4.5" fill="#EBEDF0"/>
+  <rect x="546" y="64" width="328" height="8" rx="4" fill="#EBEDF0"/>
   <g clip-path="url(#tel-bar-l)">
     <g class="lang-bars">
-      <rect x="546" y="64" width="317" height="9" fill="#1A7F37"/>
-      <rect x="864" y="64" width="4" height="9" fill="#0969DA"/>
-      <rect x="869" y="64" width="4" height="9" fill="#BF8700"/>
-      <rect x="873" y="64" width="1" height="9" fill="#6E7781"/>
+      <rect x="546" y="64" width="317" height="8" fill="#1A7F37"/>
+      <rect x="864" y="64" width="4" height="8" fill="#0969DA"/>
+      <rect x="869" y="64" width="4" height="8" fill="#BF8700"/>
+      <rect x="873" y="64" width="1" height="8" fill="#6E7781"/>
     </g>
-    <rect x="546" y="64" width="54" height="9" fill="#FFFFFF" class="lang-glint"/>
   </g>
 
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
-    <circle cx="552" cy="100" r="4.5" fill="#1A7F37"/>
-    <text x="564" y="104" fill="#111111" font-weight="600">JavaScript 99.5%</text>
+  <g font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-size="11.5">
+    <text x="546" y="98" fill="#1A7F37" font-weight="600">#1</text>
+    <text x="572" y="98" fill="#111111" font-weight="500">JavaScript</text>
+    <text x="874" y="98" text-anchor="end" fill="#111111" font-weight="600">99.5% (688.1 KB)</text>
 
-    <circle cx="722" cy="100" r="4.5" fill="#0969DA"/>
-    <text x="734" y="104" fill="#111111" font-weight="600">CSS 0.2%</text>
+    <text x="546" y="120" fill="#0969DA" font-weight="600">#2</text>
+    <text x="572" y="120" fill="#111111" font-weight="500">CSS</text>
+    <text x="874" y="120" text-anchor="end" fill="#4B5563">0.2% (1.5 KB)</text>
 
-    <circle cx="552" cy="128" r="4.5" fill="#BF8700"/>
-    <text x="564" y="132" fill="#111111" font-weight="600">HTML 0.2%</text>
+    <text x="546" y="142" fill="#BF8700" font-weight="600">#3</text>
+    <text x="572" y="142" fill="#111111" font-weight="500">HTML</text>
+    <text x="874" y="142" text-anchor="end" fill="#4B5563">0.2% (1.5 KB)</text>
 
-    <circle cx="722" cy="128" r="4.5" fill="#6E7781"/>
-    <text x="734" y="132" fill="#111111" font-weight="600">Nix &lt;0.1%</text>
+    <text x="546" y="164" fill="#6E7781" font-weight="600">#4</text>
+    <text x="572" y="164" fill="#111111" font-weight="500">Nix</text>
+    <text x="874" y="164" text-anchor="end" fill="#4B5563">&lt;0.1% (0.2 KB)</text>
   </g>
 
-  <text x="546" y="170" fill="#4B5563" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">
-    *Public repos only. React, Laravel &amp; Express live in private repos.
+  <text x="546" y="190" fill="#57606A" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11">
+    *Public repos only; TS, PHP, Rust, and Java live in private/local projects.
   </text>
 </svg>

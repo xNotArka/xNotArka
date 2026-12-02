@@ -1,4 +1,4 @@
-<svg width="900" height="156" viewBox="0 0 900 156" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="xNotArka Systems Flow - Dark">
+<svg width="900" height="136" viewBox="0 0 900 136" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="xNotArka Systems Flow - Dark">
   <defs>
     <style>
       @keyframes wireFlow {
@@ -10,125 +10,55 @@
         92% { opacity: 1; }
         100% { transform: translateX(668px); opacity: 0; }
       }
-      @keyframes eqWaveA {
-        0%, 100% { transform: scaleY(0.35); opacity: 0.35; }
-        50% { transform: scaleY(1); opacity: 0.9; }
-      }
-      @keyframes eqWaveB {
-        0%, 100% { transform: scaleY(0.95); opacity: 0.85; }
-        50% { transform: scaleY(0.3); opacity: 0.3; }
-      }
-      .flow-wire {
-        stroke-dasharray: 4 4;
-        animation: wireFlow 1.2s linear infinite;
-      }
-      .signal-dot {
-        animation: signalTravel 4.4s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-      }
-      .eq-a {
-        transform-box: fill-box;
-        transform-origin: bottom center;
-        animation: eqWaveA 2.2s ease-in-out infinite;
-      }
-      .eq-b {
-        transform-box: fill-box;
-        transform-origin: bottom center;
-        animation: eqWaveB 2.6s ease-in-out infinite;
-      }
+      .flow-wire { stroke-dasharray: 4 4; animation: wireFlow 1.4s linear infinite; }
+      .signal-dot { animation: signalTravel 4.8s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .flow-wire, .signal-dot, .eq-a, .eq-b { animation: none; }
+        .flow-wire, .signal-dot { animation: none; }
         .signal-dot { opacity: 0; }
       }
     </style>
   </defs>
 
-  <rect x="0.5" y="0.5" width="899" height="155" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <rect x="0.5" y="0.5" width="899" height="135" rx="8" fill="#0D1117" stroke="#30363D"/>
 
-  <!-- Header -->
-  <text x="24" y="28" fill="#3FB950" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">
+  <text x="24" y="30" fill="#F0F6FC" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="400">
     Systems &amp; Execution Flow
   </text>
-  <text x="874" y="28" text-anchor="end" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">
-    UI -&gt; API -&gt; Data -&gt; Real-Time
+  <text x="874" y="30" text-anchor="end" fill="#8B949E" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-size="11.5">
+    Web -&gt; Desktop -&gt; Backend -&gt; Real-Time
   </text>
 
-  <!-- Connector Wires -->
-  <line x1="208" y1="76" x2="246" y2="76" stroke="#3FB950" stroke-width="1.5" class="flow-wire"/>
-  <line x1="430" y1="76" x2="468" y2="76" stroke="#3FB950" stroke-width="1.5" class="flow-wire"/>
-  <line x1="652" y1="76" x2="690" y2="76" stroke="#3FB950" stroke-width="1.5" class="flow-wire"/>
+  <line x1="208" y1="84" x2="246" y2="84" stroke="#30363D" stroke-width="1.5" class="flow-wire"/>
+  <line x1="430" y1="84" x2="468" y2="84" stroke="#30363D" stroke-width="1.5" class="flow-wire"/>
+  <line x1="652" y1="84" x2="690" y2="84" stroke="#30363D" stroke-width="1.5" class="flow-wire"/>
 
   <!-- Node 1 -->
-  <g transform="translate(24, 46)">
-    <rect x="0.5" y="0.5" width="183" height="59" rx="6" fill="#161B22" stroke="#30363D"/>
-    <rect x="0" y="0" width="184" height="3" rx="1.5" fill="#3FB950"/>
-    <text x="14" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Web &amp; Frontend</text>
-    <text x="14" y="45" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">React &#183; Vite &#183; Motion</text>
+  <g transform="translate(24, 52)">
+    <rect x="0.5" y="0.5" width="183" height="63" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="27" fill="#F0F6FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Web &amp; Frontend</text>
+    <text x="14" y="47" fill="#8B949E" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-size="11">Next.js &#183; React &#183; TS</text>
   </g>
 
   <!-- Node 2 -->
-  <g transform="translate(246, 46)">
-    <rect x="0.5" y="0.5" width="183" height="59" rx="6" fill="#161B22" stroke="#30363D"/>
-    <rect x="0" y="0" width="184" height="3" rx="1.5" fill="#3FB950"/>
-    <text x="14" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">REST API Gateway</text>
-    <text x="14" y="45" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Express &#183; Rate Limit</text>
+  <g transform="translate(246, 52)">
+    <rect x="0.5" y="0.5" width="183" height="63" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="27" fill="#F0F6FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Desktop &amp; Systems</text>
+    <text x="14" y="47" fill="#8B949E" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-size="11">Tauri &#183; Rust &#183; Java</text>
   </g>
 
   <!-- Node 3 -->
-  <g transform="translate(468, 46)">
-    <rect x="0.5" y="0.5" width="183" height="59" rx="6" fill="#161B22" stroke="#30363D"/>
-    <rect x="0" y="0" width="184" height="3" rx="1.5" fill="#3FB950"/>
-    <text x="14" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Backend &amp; Data</text>
-    <text x="14" y="45" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Laravel &#183; Prisma</text>
+  <g transform="translate(468, 52)">
+    <rect x="0.5" y="0.5" width="183" height="63" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="27" fill="#F0F6FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Backend &amp; APIs</text>
+    <text x="14" y="47" fill="#8B949E" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-size="11">Laravel &#183; Express &#183; PHP</text>
   </g>
 
   <!-- Node 4 -->
-  <g transform="translate(690, 46)">
-    <rect x="0.5" y="0.5" width="183" height="59" rx="6" fill="#161B22" stroke="#30363D"/>
-    <rect x="0" y="0" width="184" height="3" rx="1.5" fill="#3FB950"/>
-    <text x="14" y="26" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700">Real-Time Bots</text>
-    <text x="14" y="45" fill="#9CA3AF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Lavalink &#183; Baileys</text>
+  <g transform="translate(690, 52)">
+    <rect x="0.5" y="0.5" width="183" height="63" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="14" y="27" fill="#F0F6FC" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">Real-Time &amp; Bots</text>
+    <text x="14" y="47" fill="#8B949E" font-family="'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace" font-size="11">Lavalink &#183; Baileys</text>
   </g>
 
-  <!-- Traveling Signal Packet -->
-  <circle cx="206" cy="76" r="4" fill="#7EE787" class="signal-dot"/>
-
-  <!-- Bottom Signal Rhythm Strip -->
-  <g fill="#3FB950">
-    <rect x="24" y="126" width="6" height="14" rx="1.5" class="eq-a"/>
-    <rect x="48" y="124" width="6" height="16" rx="1.5" class="eq-b"/>
-    <rect x="72" y="128" width="6" height="12" rx="1.5" class="eq-a"/>
-    <rect x="96" y="122" width="6" height="18" rx="1.5" class="eq-b"/>
-    <rect x="120" y="126" width="6" height="14" rx="1.5" class="eq-a"/>
-    <rect x="144" y="124" width="6" height="16" rx="1.5" class="eq-b"/>
-    <rect x="168" y="128" width="6" height="12" rx="1.5" class="eq-a"/>
-    <rect x="192" y="122" width="6" height="18" rx="1.5" class="eq-b"/>
-    <rect x="216" y="126" width="6" height="14" rx="1.5" class="eq-a"/>
-    <rect x="240" y="123" width="6" height="17" rx="1.5" class="eq-b"/>
-    <rect x="264" y="127" width="6" height="13" rx="1.5" class="eq-a"/>
-    <rect x="288" y="122" width="6" height="18" rx="1.5" class="eq-b"/>
-    <rect x="312" y="126" width="6" height="14" rx="1.5" class="eq-a"/>
-    <rect x="336" y="124" width="6" height="16" rx="1.5" class="eq-b"/>
-    <rect x="360" y="128" width="6" height="12" rx="1.5" class="eq-a"/>
-    <rect x="384" y="122" width="6" height="18" rx="1.5" class="eq-b"/>
-    <rect x="408" y="126" width="6" height="14" rx="1.5" class="eq-a"/>
-    <rect x="432" y="124" width="6" height="16" rx="1.5" class="eq-b"/>
-    <rect x="456" y="127" width="6" height="13" rx="1.5" class="eq-a"/>
-    <rect x="480" y="122" width="6" height="18" rx="1.5" class="eq-b"/>
-    <rect x="504" y="126" width="6" height="14" rx="1.5" class="eq-a"/>
-    <rect x="528" y="124" width="6" height="16" rx="1.5" class="eq-b"/>
-    <rect x="552" y="128" width="6" height="12" rx="1.5" class="eq-a"/>
-    <rect x="576" y="122" width="6" height="18" rx="1.5" class="eq-b"/>
-    <rect x="600" y="126" width="6" height="14" rx="1.5" class="eq-a"/>
-    <rect x="624" y="123" width="6" height="17" rx="1.5" class="eq-b"/>
-    <rect x="648" y="127" width="6" height="13" rx="1.5" class="eq-a"/>
-    <rect x="672" y="122" width="6" height="18" rx="1.5" class="eq-b"/>
-    <rect x="696" y="126" width="6" height="14" rx="1.5" class="eq-a"/>
-    <rect x="720" y="124" width="6" height="16" rx="1.5" class="eq-b"/>
-    <rect x="744" y="128" width="6" height="12" rx="1.5" class="eq-a"/>
-    <rect x="768" y="122" width="6" height="18" rx="1.5" class="eq-b"/>
-    <rect x="792" y="126" width="6" height="14" rx="1.5" class="eq-a"/>
-    <rect x="816" y="124" width="6" height="16" rx="1.5" class="eq-b"/>
-    <rect x="840" y="127" width="6" height="13" rx="1.5" class="eq-a"/>
-    <rect x="864" y="123" width="6" height="17" rx="1.5" class="eq-b"/>
-  </g>
+  <circle cx="206" cy="84" r="3.5" fill="#3FB950" class="signal-dot"/>
 </svg>
