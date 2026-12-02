@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-light.svg" alt="xNotArka (@ziakholder) Editorial Masthead" width="100%" />
+  <img src="./assets/hero-light.svg" alt="xNotArka Editorial Masthead" width="100%" />
 </picture>
 
 <p align="center">
@@ -28,13 +28,13 @@
 
 **Bahasa Indonesia &amp; English**
 
-Saya **xNotArka** (`@ziakholder`), developer di Indonesia yang membangun aplikasi web, aplikasi desktop, REST API, dan sistem otomasi real-time.
+Saya **xNotArka** (`github.com/xNotArka`), developer di Indonesia yang membangun aplikasi web, aplikasi desktop, REST API, dan sistem otomasi real-time.
 
 I build software across web, desktop, and backend infrastructure:
 
 - **Web &amp; Full-Stack:** Aplikasi web menggunakan **HTML**, **CSS**, **JavaScript**, **TypeScript**, **React**, **Next.js**, **Vite**, serta **PHP** dan **Laravel**.
 - **Desktop &amp; Systems:** Eksplorasi dan pengembangan aplikasi lintas platform dengan **Rust**, **Tauri**, dan **Java**.
-- **Backend &amp; Bots:** REST API berbasis **Node.js**, **Express**, dan **Prisma**, serta sistem real-time dan pustaka WhatsApp **[Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian)**.
+- **Backend &amp; Bots:** REST API berbasis **Node.js**, **Express**, dan **Prisma**, serta sistem real-time dan pustaka WhatsApp **[Leaves-Guardian](https://github.com/xNotArka/Leaves-Guardian)**.
 
 </td>
 <td width="46%" valign="top">
@@ -42,7 +42,7 @@ I build software across web, desktop, and backend infrastructure:
 ```json
 {
   "name": "xNotArka",
-  "handle": "@ziakholder",
+  "handle": "@xNotArka",
   "location": "Indonesia (UTC+7)",
   "languages": ["HTML", "CSS", "JS", "TS", "PHP", "Rust", "Java"],
   "frameworks": ["Next.js", "Tauri", "Laravel", "React", "Express"],
@@ -106,7 +106,7 @@ I build software across web, desktop, and backend infrastructure:
 
 | Project | Deskripsi (ID &amp; EN) | Stack |
 | :--- | :--- | :--- |
-| **[Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian)**<br /><sub>v0.4.1 &middot; [Docs](https://leavesguardian.enginelabs.my.id/)</sub> | Wrapper library Baileys v7 ESM untuk bot WhatsApp dengan pemulihan sesi, pairing code 8 karakter, dan privacy log.<br />*Modular Baileys v7 ESM wrapper featuring session recovery, 8-char pairing code, and log scrubbing.* | `Node.js` `JavaScript` `node --test` |
+| **[Leaves-Guardian](https://github.com/xNotArka/Leaves-Guardian)**<br /><sub>v0.4.1 &middot; [Docs](https://leavesguardian.enginelabs.my.id/)</sub> | Wrapper library Baileys v7 ESM untuk bot WhatsApp dengan pemulihan sesi, pairing code 8 karakter, dan privacy log.<br />*Modular Baileys v7 ESM wrapper featuring session recovery, 8-char pairing code, and log scrubbing.* | `Node.js` `JavaScript` `node --test` |
 
 <sub>Proyek web, desktop, dan backend lainnya saat ini bersifat privat atau belum dipublikasikan ke GitHub. / Other web, desktop, and backend builds are currently private or unpublished.</sub>
 
@@ -114,10 +114,10 @@ I build software across web, desktop, and backend infrastructure:
 
 ## Connect &amp; Availability
 
-- **GitHub:** [github.com/ziakholder](https://github.com/ziakholder)
+- **GitHub:** [github.com/xNotArka](https://github.com/xNotArka)
 - **Documentation:** [leavesguardian.enginelabs.my.id](https://leavesguardian.enginelabs.my.id/)
 - **Availability:** Open for web, desktop, REST API, and automation collaborations (Indonesia, UTC+7).
 
 ---
 
-<sub>xNotArka (`@ziakholder`) &middot; Indonesia (UTC+7) &middot; Bahasa Indonesia &amp; English</sub>
+<sub>xNotArka (`@xNotArka`) &middot; Indonesia (UTC+7) &middot; Bahasa Indonesia &amp; English</sub>
