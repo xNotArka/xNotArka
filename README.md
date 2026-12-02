@@ -97,8 +97,8 @@ On the automation and real-time side, I build Discord systems (music playback vi
 | :--- | :--- | :--- | :--- |
 | [Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian) | Wrapper library Baileys ESM untuk otomasi WhatsApp dengan pemulihan sesi dan pairing code ([Docs](https://leavesguardian.enginelabs.my.id/)). | Modular ESM Baileys wrapper for WhatsApp automation with session recovery and pairing code support ([Docs](https://leavesguardian.enginelabs.my.id/)). | `Node.js` `JavaScript` |
 | [Leaves-Guardian-libs](https://github.com/ziakholder/Leaves-Guardian-libs) | Modul dan pustaka pendukung ekosistem Leaves-Guardian. | Supporting libraries and modules for the Leaves-Guardian ecosystem. | `Node.js` `JavaScript` |
-| [Spike](https://github.com/ziakholder/Spike) | Workspace cloud dan eksperimen otomasi berbasis JavaScript dan Nix. | Cloud workspace and automation project built with JavaScript and Nix. | `JavaScript` `Nix` |
-| [plus-home.github.io](https://github.com/ziakholder/plus-home.github.io) | Halaman web statis dengan tata letak HTML dan CSS. | Static web page built with HTML and CSS. | `HTML` `CSS` |
+
+<sub>Proyek web, REST API, dan bot Discord lainnya saat ini dikelola di repository privat. / Web, REST API, and Discord bot projects are currently maintained in private repositories.</sub>
 
 ---
 
@@ -108,9 +108,9 @@ On the automation and real-time side, I build Discord systems (music playback vi
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,nodejs,react,vite,express,php,laravel,prisma,html,css,git,nix&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,nodejs,react,vite,express,php,laravel,prisma,html,css,git,nix&theme=light" />
-    <img src="https://skillicons.dev/icons?i=js,nodejs,react,vite,express,php,laravel,prisma,html,css,git,nix&theme=light" alt="JavaScript, Node.js, React, Vite, Express, PHP, Laravel, Prisma, HTML, CSS, Git, Nix" height="44" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,nodejs,react,vite,express,php,laravel,prisma,html,css,git&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,nodejs,react,vite,express,php,laravel,prisma,html,css,git&theme=light" />
+    <img src="https://skillicons.dev/icons?i=js,nodejs,react,vite,express,php,laravel,prisma,html,css,git&theme=light" alt="JavaScript, Node.js, React, Vite, Express, PHP, Laravel, Prisma, HTML, CSS, Git" height="44" />
   </picture>
 </p>
 
@@ -118,7 +118,7 @@ On the automation and real-time side, I build Discord systems (music playback vi
 | :--- | :--- | :--- |
 | `React` &amp; `Vite` | `Node.js` (`>= 18`) &amp; `Express` | `Lavalink` &amp; `NodeLink` |
 | `JavaScript` (ESM) | `PHP` (`8.3+`) &amp; `Laravel` | `@whiskeysockets/baileys` |
-| `HTML5` &amp; `CSS3` | `Prisma` &amp; REST APIs | `Git`, `Nix`, `node --test` |
+| `HTML5` &amp; `CSS3` | `Prisma` &amp; REST APIs | `Git` &amp; `node --test` |
 | `Framer Motion` &amp; `Anime.js` | Rate Limiting &amp; Auth | `Remotion` &amp; `Blockbench` |
 
 ---
