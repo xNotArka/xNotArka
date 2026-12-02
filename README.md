@@ -1,49 +1,47 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="xNotArka (@ziakholder) GitHub Profile Banner" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg" />
+  <img src="./assets/masthead-light.svg" alt="xNotArka (@ziakholder) Profile Masthead" width="100%" />
+</picture>
 
-  <br /><br />
+<p>
+  <a href="#about">About (ID / EN)</a>
+  &nbsp;&middot;&nbsp;
+  <a href="#flagship">Leaves-Guardian</a>
+  &nbsp;&middot;&nbsp;
+  <a href="#repositories">Repositories</a>
+  &nbsp;&middot;&nbsp;
+  <a href="#stack">Stack</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://leavesguardian.enginelabs.my.id/">Leaves-Guardian Docs</a>
+</p>
 
-  <p>
-    <a href="#-tentang-saya--about-me"><strong>🇮🇩 Indonesia</strong></a>
-    &nbsp;·&nbsp;
-    <a href="#-tentang-saya--about-me"><strong>🇺🇸 English</strong></a>
-    &nbsp;·&nbsp;
-    <a href="#-proyek-unggulan--featured-projects"><strong>🚀 Projects</strong></a>
-    &nbsp;·&nbsp;
-    <a href="#%EF%B8%8F-teknologi--tech-stack"><strong>🛠️ Tech Stack</strong></a>
-    &nbsp;·&nbsp;
-    <a href="https://leavesguardian.enginelabs.my.id/"><strong>📚 Docs</strong></a>
-  </p>
+<a id="about"></a>
 
-  <img src="./assets/pillars.svg" alt="Core Focus: Bot Infrastructure, Web Engineering, Libraries & DX" width="100%" />
-</div>
-
----
-
-## 👋 Tentang Saya · About Me
+## Tentang Saya / About
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🇮🇩 Bahasa Indonesia
+**Bahasa Indonesia**
 
-Halo! Saya **xNotArka** (`@ziakholder`), developer dari Indonesia yang berfokus pada **otomasi WhatsApp**, **infrastruktur bot Node.js**, dan **pengembangan web**.
+Saya **xNotArka** (`@ziakholder`), developer di Indonesia yang mengerjakan infrastruktur bot WhatsApp dan aplikasi web.
 
-- 🍃 **Fokus utama:** Merancang **[Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian)** — wrapper library di atas `@whiskeysockets/baileys` dengan auto-reconnect, pairing code, normalisasi pesan, dan logging yang bersih.
-- 🌐 **Pengembangan web:** Membangun sistem backend serta antarmuka responsif memakai **JavaScript**, **HTML/CSS**, dan **PHP / Laravel**.
-- 📖 **Prinsip kerja:** Kode modular, penanganan error yang aman, dan dokumentasi yang jelas di [leavesguardian.enginelabs.my.id](https://leavesguardian.enginelabs.my.id/).
+Pekerjaan utama saya saat ini adalah [Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian), sebuah wrapper library Node.js di atas `@whiskeysockets/baileys`. Fokusnya ada pada hal-hal teknis yang sering merepotkan saat menjalankan bot: pemulihan sesi, autentikasi pairing code, pengelompokan pesan masuk yang aman, serta log terminal yang tidak bocor nomor telepon.
+
+Di luar bot, saya membangun aplikasi web menggunakan JavaScript, HTML/CSS, serta PHP dan Laravel.
 
 </td>
 <td width="50%" valign="top">
 
-### 🇺🇸 English
+**English**
 
-Hi! I'm **xNotArka** (`@ziakholder`), a developer from Indonesia focused on **WhatsApp automation**, **Node.js bot infrastructure**, and **web development**.
+I am **xNotArka** (`@ziakholder`), a developer based in Indonesia working on WhatsApp bot infrastructure and web applications.
 
-- 🍃 **Main focus:** Maintaining **[Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian)** — a modular `@whiskeysockets/baileys` wrapper featuring deterministic reconnect backoff, pairing-code auth, safe message normalization, and clean terminal logging.
-- 🌐 **Web engineering:** Building full-stack applications and clean frontends with **JavaScript**, **HTML/CSS**, and **PHP / Laravel**.
-- 📖 **Approach:** Modular architecture, defensive error handling, and clear documentation at [leavesguardian.enginelabs.my.id](https://leavesguardian.enginelabs.my.id/).
+My primary open-source project is [Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian), a Node.js wrapper built on top of `@whiskeysockets/baileys`. It focuses on the operational details of running bots reliably: session recovery, pairing-code login, defensive inbound message unwrapping, and terminal logging with automatic phone-number masking.
+
+Alongside automation tooling, I build web backends and frontends with JavaScript, HTML/CSS, and PHP/Laravel.
 
 </td>
 </tr>
@@ -51,117 +49,71 @@ Hi! I'm **xNotArka** (`@ziakholder`), a developer from Indonesia focused on **Wh
 
 ---
 
-## 🚀 Proyek Unggulan · Featured Projects
+<a id="flagship"></a>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## Flagship Project: Leaves-Guardian
 
-### 🍃 [Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian)
-`Flagship` · `Node.js` · `JavaScript`
+**Bahasa Indonesia:** Wrapper modular ESM (`Node.js >= 18`) untuk mengelola siklus koneksi WhatsApp (`OPEN` vs `READY`), backoff reconnect deterministik, dan pipeline pesan terstandarisasi. Dokumentasi lengkap tersedia di [leavesguardian.enginelabs.my.id](https://leavesguardian.enginelabs.my.id/).
 
-🇮🇩 Wrapper library Baileys untuk bot WhatsApp siap produksi (session recovery, custom pairing code, rate limiting, media processing).<br />
-🇺🇸 Production-ready Baileys wrapper library for WhatsApp bots with resilient session recovery and normalized message pipelines.
+**English:** Modular ESM wrapper (`Node.js >= 18`) separating socket connection from client readiness, deterministic reconnect backoff, and a normalized message pipeline. Full documentation lives at [leavesguardian.enginelabs.my.id](https://leavesguardian.enginelabs.my.id/).
 
-🔗 [Repository](https://github.com/ziakholder/Leaves-Guardian) &nbsp;·&nbsp; 📚 [Documentation](https://leavesguardian.enginelabs.my.id/)
+<br />
 
-</td>
-<td width="50%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/leaves-arch-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/leaves-arch-light.svg" />
+  <img src="./assets/leaves-arch-light.svg" alt="Leaves-Guardian modular wrapper architecture" width="100%" />
+</picture>
 
-### 🧩 [Leaves-Guardian-libs](https://github.com/ziakholder/Leaves-Guardian-libs)
-`Ecosystem` · `Node.js` · `Modules`
-
-🇮🇩 Kumpulan modul dan pustaka pendukung untuk memperluas ekosistem Leaves-Guardian.<br />
-🇺🇸 Supporting libraries and reusable modules built around the Leaves-Guardian ecosystem.
-
-🔗 [Repository](https://github.com/ziakholder/Leaves-Guardian-libs)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### ⚡ [Spike](https://github.com/ziakholder/Spike)
-`Workspace` · `JavaScript` · `Nix`
-
-🇮🇩 Eksperimen cloud workspace dan otomasi berbasis JavaScript serta konfigurasi lingkungan Nix.<br />
-🇺🇸 Cloud workspace and automation project configured with JavaScript and Nix.
-
-🔗 [Repository](https://github.com/ziakholder/Spike)
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 [plus-home.github.io](https://github.com/ziakholder/plus-home.github.io)
-`Web` · `HTML` · `CSS`
-
-🇮🇩 Proyek halaman web statis yang berfokus pada tata letak dan styling antarmuka bersih.<br />
-🇺🇸 Static web showcase focused on clean layout and styling.
-
-🔗 [Repository](https://github.com/ziakholder/plus-home.github.io) &nbsp;·&nbsp; 📂 [All Repos](https://github.com/ziakholder?tab=repositories)
-
-</td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/ziakholder/Leaves-Guardian">Browse Leaves-Guardian source</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://leavesguardian.enginelabs.my.id/">Read documentation</a>
+</p>
 
 ---
 
-## 🛠️ Teknologi · Tech Stack
+<a id="repositories"></a>
 
-<table>
-<tr>
-<td width="33%" valign="top">
+## Repositories Lainnya / Other Repositories
 
-**Runtime &amp; Languages**<br />
-<sub>Bahasa &amp; Ekosistem</sub>
+| Repository | Deskripsi (ID) | Description (EN) | Stack |
+| :--- | :--- | :--- | :--- |
+| [Leaves-Guardian-libs](https://github.com/ziakholder/Leaves-Guardian-libs) | Modul dan pustaka pendukung untuk ekosistem Leaves-Guardian. | Supporting libraries and modules for the Leaves-Guardian ecosystem. | `Node.js` `JavaScript` |
+| [Spike](https://github.com/ziakholder/Spike) | Workspace cloud dan eksperimen otomasi berbasis JavaScript dan Nix. | Cloud workspace and automation project built with JavaScript and Nix. | `JavaScript` `Nix` |
+| [plus-home.github.io](https://github.com/ziakholder/plus-home.github.io) | Halaman web statis dengan tata letak HTML dan CSS. | Static web page built with HTML and CSS. | `HTML` `CSS` |
 
-<br />
+---
 
-![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=3FB950)
-![PHP](https://img.shields.io/badge/PHP-0D1117?style=for-the-badge&logo=php&logoColor=777BB4)
+<a id="stack"></a>
 
-</td>
-<td width="33%" valign="top">
+## Teknologi / Tech Stack
 
-**Web &amp; Frameworks**<br />
-<sub>Web &amp; Antarmuka</sub>
-
-<br />
-
-![Laravel](https://img.shields.io/badge/Laravel-0D1117?style=for-the-badge&logo=laravel&logoColor=FF2D20)
-![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge&logo=css3&logoColor=58A6FF)
-
-</td>
-<td width="33%" valign="top">
-
-**Tooling &amp; Workflow**<br />
-<sub>Perkakas &amp; Otomasi</sub>
-
-<br />
-
-![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F0F6FC)
-![Nix](https://img.shields.io/badge/Nix-0D1117?style=for-the-badge&logo=nixos&logoColor=7EBAE4)
-
-</td>
-</tr>
-</table>
+| Runtime &amp; Languages | Web &amp; Frameworks | Tooling &amp; Environment |
+| :--- | :--- | :--- |
+| `JavaScript` (ESM / Browser) | `Laravel` (Backend &amp; APIs) | `Git` &amp; GitHub |
+| `Node.js` (`>= 18`) | `HTML5` &amp; `CSS3` | `Nix` (Reproducible Env) |
+| `PHP` (`8.3+`) | `@whiskeysockets/baileys` | `node --test` |
 
 ---
 
 <details>
-<summary>📊 <strong>Statistik GitHub · GitHub Stats (Klik untuk buka / Click to expand)</strong></summary>
+<summary>Statistik GitHub / GitHub Activity (Klik untuk buka / Click to expand)</summary>
 <br />
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ziakholder&show_icons=true&bg_color=0D1117&border_color=30363D&title_color=3FB950&icon_color=58A6FF&text_color=C9D1D9" alt="ziakholder GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ziakholder&layout=compact&bg_color=0D1117&border_color=30363D&title_color=3FB950&text_color=C9D1D9" alt="ziakholder Top Languages" height="165" />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ziakholder&show_icons=true&bg_color=0D1117&border_color=30363D&title_color=3FB950&icon_color=3FB950&text_color=F0F6FC" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ziakholder&show_icons=true&bg_color=FFFFFF&border_color=D0D7DE&title_color=1A7F37&icon_color=1A7F37&text_color=111111" />
+    <img src="https://github-readme-stats.vercel.app/api?username=ziakholder&show_icons=true&bg_color=FFFFFF&border_color=D0D7DE&title_color=1A7F37&icon_color=1A7F37&text_color=111111" alt="ziakholder GitHub Stats" height="165" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ziakholder&layout=compact&bg_color=0D1117&border_color=30363D&title_color=3FB950&text_color=F0F6FC" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ziakholder&layout=compact&bg_color=FFFFFF&border_color=D0D7DE&title_color=1A7F37&text_color=111111" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ziakholder&layout=compact&bg_color=FFFFFF&border_color=D0D7DE&title_color=1A7F37&text_color=111111" alt="ziakholder Top Languages" height="165" />
+  </picture>
 </p>
 </details>
 
 <br />
 
-<div align="center">
-  <img src="./assets/footer.svg" alt="xNotArka (@ziakholder) Footer" width="100%" />
-</div>
+<sub>xNotArka (`@ziakholder`) · <a href="https://github.com/ziakholder?tab=repositories">Lihat semua repository / View all repositories</a></sub>
