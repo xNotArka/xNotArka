@@ -17,7 +17,7 @@
   <p>
     <a href="#about">About (ID / EN)</a>
     &nbsp;&middot;&nbsp;
-    <a href="#activity">Contribution Activity</a>
+    <a href="#systems">Systems Flow</a>
     &nbsp;&middot;&nbsp;
     <a href="#stack">Tech Stack</a>
     &nbsp;&middot;&nbsp;
@@ -71,15 +71,15 @@ I build fast, reliable software across overlapping domains:
 </tr>
 </table>
 
-<a id="activity"></a>
+<a id="systems"></a>
 
-## Contribution Activity
+## Systems &amp; Execution Flow / Alur Sistem
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ziakholder/ziakholder/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ziakholder/ziakholder/output/github-contribution-grid-snake.svg" />
-    <img src="https://raw.githubusercontent.com/ziakholder/ziakholder/output/github-contribution-grid-snake.svg" alt="ziakholder GitHub Contribution Snake" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pulse-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pulse-light.svg" />
+    <img src="./assets/pulse-light.svg" alt="xNotArka Systems Flow" width="100%" />
   </picture>
 </div>
 
