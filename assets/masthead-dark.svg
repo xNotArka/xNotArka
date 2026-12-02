@@ -21,20 +21,11 @@
         25%, 95% { opacity: 0.45; }
         100% { opacity: 1; }
       }
-      .rule-runner {
-        animation: ruleSweep 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite;
-      }
-      .slash-mark {
-        stroke-dasharray: 24;
-        animation: slashPulse 5.5s ease-in-out infinite;
-      }
-      .spec-active-bar {
-        animation: specHighlight 5.5s ease-in-out infinite;
-      }
+      .rule-runner { animation: ruleSweep 5.5s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
+      .slash-mark { stroke-dasharray: 24; animation: slashPulse 5.5s ease-in-out infinite; }
+      .spec-active-bar { animation: specHighlight 5.5s ease-in-out infinite; }
       @media (prefers-reduced-motion: reduce) {
-        .rule-runner, .slash-mark, .spec-active-bar {
-          animation: none;
-        }
+        .rule-runner, .slash-mark, .spec-active-bar { animation: none; }
       }
     </style>
   </defs>
@@ -46,7 +37,6 @@
   </g>
   <rect x="0" y="207" width="900" height="1" fill="#30363D"/>
 
-  <!-- Left Masthead -->
   <g transform="translate(0, 28)">
     <rect x="0.75" y="0.75" width="26.5" height="26.5" stroke="#F0F6FC" stroke-width="1.5"/>
     <path d="M8 20L20 8" stroke="#3FB950" stroke-width="2.2" stroke-linecap="square" class="slash-mark"/>
@@ -61,27 +51,25 @@
     </text>
 
     <text x="0" y="118" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500">
-      WhatsApp bot infrastructure and web applications.
+      Full-stack web apps, REST APIs, and automation systems.
     </text>
     <text x="0" y="142" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5">
-      Infrastruktur bot WhatsApp dan pengembangan aplikasi web.
+      Aplikasi web full-stack, backend API, bot, dan perkakas developer.
     </text>
   </g>
 
-  <!-- Vertical Swiss Structural Divider -->
   <line x1="590" y1="24" x2="590" y2="184" stroke="#30363D" stroke-width="1"/>
-  <rect x="589" y="82" width="3" height="24" fill="#3FB950" class="spec-active-bar"/>
+  <rect x="589" y="42" width="3" height="24" fill="#3FB950" class="spec-active-bar"/>
 
-  <!-- Right Spec Index -->
   <g transform="translate(618, 30)">
     <text x="0" y="12" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Focus</text>
-    <text x="0" y="30" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500">Bot Infrastructure, Web</text>
+    <text x="0" y="30" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">Web, APIs &amp; Automation</text>
 
-    <text x="0" y="56" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Flagship Project</text>
-    <text x="0" y="74" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">Leaves-Guardian</text>
+    <text x="0" y="56" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Frontend</text>
+    <text x="0" y="74" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500">React, Vite, HTML/CSS</text>
 
-    <text x="0" y="100" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Primary Stack</text>
-    <text x="0" y="118" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500">Node.js, JS, Laravel</text>
+    <text x="0" y="100" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Backend &amp; Bots</text>
+    <text x="0" y="118" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500">Node, Express, Laravel</text>
 
     <text x="0" y="144" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">Languages</text>
     <text x="0" y="162" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500">Indonesian, English</text>
