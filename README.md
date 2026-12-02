@@ -9,11 +9,13 @@
   &nbsp;&middot;&nbsp;
   <a href="#flagship">Leaves-Guardian</a>
   &nbsp;&middot;&nbsp;
-  <a href="#repositories">Repositories</a>
+  <a href="#milestones">Pencapaian / Milestones</a>
   &nbsp;&middot;&nbsp;
-  <a href="#stack">Stack</a>
+  <a href="#languages">Bahasa &amp; Statistik</a>
   &nbsp;&middot;&nbsp;
-  <a href="https://leavesguardian.enginelabs.my.id/">Leaves-Guardian Docs</a>
+  <a href="#stack">Stack &amp; Icons</a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://leavesguardian.enginelabs.my.id/">Docs</a>
 </p>
 
 <a id="about"></a>
@@ -28,7 +30,7 @@
 
 Saya **xNotArka** (`@ziakholder`), developer di Indonesia yang mengerjakan infrastruktur bot WhatsApp dan aplikasi web.
 
-Pekerjaan utama saya saat ini adalah [Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian), sebuah wrapper library Node.js di atas `@whiskeysockets/baileys`. Fokusnya ada pada hal-hal teknis yang sering merepotkan saat menjalankan bot: pemulihan sesi, autentikasi pairing code, pengelompokan pesan masuk yang aman, serta log terminal yang tidak bocor nomor telepon.
+Pekerjaan utama saya saat ini adalah [Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian), sebuah wrapper library Node.js di atas `@whiskeysockets/baileys`. Fokusnya ada pada hal-hal teknis yang sering merepotkan saat menjalankan bot: pemulihan sesi, autentikasi pairing code, pengelompokan pesan masuk yang aman, serta log terminal yang menyamarkan nomor telepon.
 
 Di luar bot, saya membangun aplikasi web menggunakan JavaScript, HTML/CSS, serta PHP dan Laravel.
 
@@ -73,6 +75,31 @@ Alongside automation tooling, I build web backends and frontends with JavaScript
 
 ---
 
+<a id="milestones"></a>
+
+## Pencapaian &amp; Fokus / Milestones &amp; Focus
+
+| Periode / Scope | Pencapaian (ID) | Milestone (EN) |
+| :--- | :--- | :--- |
+| `Leaves-Guardian v0.4.1` | Merilis wrapper library WhatsApp ESM di atas Baileys v7 lengkap dengan test suite (`node --test`), sistem pairing code 8 karakter, dan dokumentasi web terpisah. | Shipped ESM WhatsApp wrapper library on Baileys v7 with `node --test` coverage, custom 8-char pairing code support, and hosted documentation. |
+| `Leaves-Guardian-libs` | Memecah modul pendukung ke repositori tersendiri agar arsitektur inti tetap ringan dan modular. | Split supporting modules into a dedicated repository to keep the core wrapper focused and modular. |
+| `Web & Backend` | Membangun aplikasi web dengan PHP/Laravel, sistem QR, dan antarmuka HTML/CSS/JavaScript. | Built web applications with PHP/Laravel, QR workflows, and responsive HTML/CSS/JavaScript frontends. |
+| `2021 - Sekarang` | Aktif mengembangkan dan memelihara proyek open-source di GitHub sejak Oktober 2021 (`11` repository publik, `10` karya orisinal). | Active on GitHub since October 2021 (`11` public repositories, `10` original projects). |
+
+---
+
+<a id="languages"></a>
+
+## Rata-rata Bahasa &amp; Statistik / Languages &amp; Metrics
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
+  <img src="./assets/metrics-light.svg" alt="ziakholder Public Language Breakdown and GitHub Snapshot" width="100%" />
+</picture>
+
+---
+
 <a id="repositories"></a>
 
 ## Repositories Lainnya / Other Repositories
@@ -87,7 +114,15 @@ Alongside automation tooling, I build web backends and frontends with JavaScript
 
 <a id="stack"></a>
 
-## Teknologi / Tech Stack
+## Bahasa &amp; Teknologi yang Dikuasai / Tech Stack
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,nodejs,php,laravel,html,css,git,nix&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,nodejs,php,laravel,html,css,git,nix&theme=light" />
+    <img src="https://skillicons.dev/icons?i=js,nodejs,php,laravel,html,css,git,nix&theme=light" alt="JavaScript, Node.js, PHP, Laravel, HTML, CSS, Git, Nix" height="44" />
+  </picture>
+</p>
 
 | Runtime &amp; Languages | Web &amp; Frameworks | Tooling &amp; Environment |
 | :--- | :--- | :--- |
@@ -97,23 +132,4 @@ Alongside automation tooling, I build web backends and frontends with JavaScript
 
 ---
 
-<details>
-<summary>Statistik GitHub / GitHub Activity (Klik untuk buka / Click to expand)</summary>
-<br />
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ziakholder&show_icons=true&bg_color=0D1117&border_color=30363D&title_color=3FB950&icon_color=3FB950&text_color=F0F6FC" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ziakholder&show_icons=true&bg_color=FFFFFF&border_color=D0D7DE&title_color=1A7F37&icon_color=1A7F37&text_color=111111" />
-    <img src="https://github-readme-stats.vercel.app/api?username=ziakholder&show_icons=true&bg_color=FFFFFF&border_color=D0D7DE&title_color=1A7F37&icon_color=1A7F37&text_color=111111" alt="ziakholder GitHub Stats" height="165" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ziakholder&layout=compact&bg_color=0D1117&border_color=30363D&title_color=3FB950&text_color=F0F6FC" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ziakholder&layout=compact&bg_color=FFFFFF&border_color=D0D7DE&title_color=1A7F37&text_color=111111" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ziakholder&layout=compact&bg_color=FFFFFF&border_color=D0D7DE&title_color=1A7F37&text_color=111111" alt="ziakholder Top Languages" height="165" />
-  </picture>
-</p>
-</details>
-
-<br />
-
-<sub>xNotArka (`@ziakholder`) · <a href="https://github.com/ziakholder?tab=repositories">Lihat semua repository / View all repositories</a></sub>
+<sub>xNotArka (`@ziakholder`) &middot; <a href="https://github.com/ziakholder?tab=repositories">Lihat semua repository / View all repositories</a></sub>
