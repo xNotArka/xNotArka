@@ -1,0 +1,74 @@
+<svg width="900" height="164" viewBox="0 0 900 164" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core Focus Areas">
+  <!-- Card 1: Bot Infrastructure -->
+  <g transform="translate(0, 0)">
+    <rect x="0.5" y="0.5" width="283" height="163" rx="12" fill="#0D1117" stroke="#30363D"/>
+    <rect x="20" y="1" width="64" height="3" rx="1.5" fill="#3FB950"/>
+    <!-- Icon -->
+    <rect x="20" y="22" width="34" height="34" rx="8" fill="#161B22" stroke="#2D333B"/>
+    <path d="M30 35L35 39L30 43M38 43H44" stroke="#3FB950" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="66" y="37" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">
+      Bot Infrastructure
+    </text>
+    <text x="66" y="53" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+      Node.js · Baileys
+    </text>
+    <text x="20" y="84" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
+      Session recovery, pairing auth, dan
+    </text>
+    <text x="20" y="102" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
+      pipeline pesan yang defensif.
+    </text>
+    <text x="20" y="128" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">
+      Resilient WhatsApp automation tooling.
+    </text>
+  </g>
+
+  <!-- Card 2: Web Engineering -->
+  <g transform="translate(308, 0)">
+    <rect x="0.5" y="0.5" width="283" height="163" rx="12" fill="#0D1117" stroke="#30363D"/>
+    <rect x="20" y="1" width="64" height="3" rx="1.5" fill="#58A6FF"/>
+    <!-- Icon -->
+    <rect x="20" y="22" width="34" height="34" rx="8" fill="#161B22" stroke="#2D333B"/>
+    <path d="M32 34L27 39L32 44M42 34L47 39L42 44M39 32L35 46" stroke="#58A6FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="66" y="37" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">
+      Web Engineering
+    </text>
+    <text x="66" y="53" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+      JS · HTML/CSS · Laravel
+    </text>
+    <text x="20" y="84" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
+      Antarmuka bersih dan backend web
+    </text>
+    <text x="20" y="102" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
+      untuk kebutuhan produksi nyata.
+    </text>
+    <text x="20" y="128" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">
+      Full-stack web apps &amp; clean interfaces.
+    </text>
+  </g>
+
+  <!-- Card 3: Libraries & DX -->
+  <g transform="translate(616, 0)">
+    <rect x="0.5" y="0.5" width="283" height="163" rx="12" fill="#0D1117" stroke="#30363D"/>
+    <rect x="20" y="1" width="64" height="3" rx="1.5" fill="#A371F7"/>
+    <!-- Icon -->
+    <rect x="20" y="22" width="34" height="34" rx="8" fill="#161B22" stroke="#2D333B"/>
+    <path d="M37 30L46 35L37 40L28 35L37 30Z" stroke="#A371F7" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M28 40L37 45L46 40" stroke="#A371F7" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="66" y="37" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600">
+      Libraries &amp; DX
+    </text>
+    <text x="66" y="53" fill="#A371F7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+      Modular API · Docs
+    </text>
+    <text x="20" y="84" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
+      API modular, terminal log rapi, dan
+    </text>
+    <text x="20" y="102" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
+      dokumentasi yang mudah diikuti.
+    </text>
+    <text x="20" y="128" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">
+      Maintainable modules &amp; clear docs.
+    </text>
+  </g>
+</svg>
