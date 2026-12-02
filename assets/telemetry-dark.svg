@@ -1,0 +1,107 @@
+<svg width="900" height="200" viewBox="0 0 900 200" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="xNotArka GitHub Telemetry - Dark">
+  <defs>
+    <clipPath id="tel-bar-d">
+      <rect x="546" y="64" width="328" height="9" rx="4.5"/>
+    </clipPath>
+    <style>
+      @keyframes ringFill {
+        0% { stroke-dashoffset: 264; }
+        100% { stroke-dashoffset: 2; }
+      }
+      @keyframes barSlide {
+        0% { transform: scaleX(0); }
+        100% { transform: scaleX(1); }
+      }
+      @keyframes barGlint {
+        0% { transform: translateX(-60px); opacity: 0; }
+        20% { opacity: 0.3; }
+        80% { opacity: 0.3; }
+        100% { transform: translateX(350px); opacity: 0; }
+      }
+      .ring-prog {
+        stroke-dasharray: 264;
+        transform-origin: 436px 100px;
+        transform: rotate(-90deg);
+        animation: ringFill 1.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .lang-bars {
+        transform-origin: 546px 64px;
+        animation: barSlide 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+      .lang-glint { animation: barGlint 5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .ring-prog, .lang-bars, .lang-glint { animation: none; }
+        .ring-prog { stroke-dashoffset: 2; }
+        .lang-glint { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="199" rx="10" fill="#0D1117" stroke="#30363D"/>
+
+  <!-- Left: Account Telemetry -->
+  <text x="28" y="34" fill="#3FB950" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">
+    xNotArka GitHub Telemetry
+  </text>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">
+    <text x="28" y="66" fill="#9CA3AF">Public Repositories</text>
+    <text x="320" y="66" text-anchor="end" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="700">11</text>
+
+    <text x="28" y="92" fill="#9CA3AF">Original Repositories</text>
+    <text x="320" y="92" text-anchor="end" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="700">10</text>
+
+    <text x="28" y="118" fill="#9CA3AF">Public Stars</text>
+    <text x="320" y="118" text-anchor="end" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="700">2</text>
+
+    <text x="28" y="144" fill="#9CA3AF">Member Since</text>
+    <text x="320" y="144" text-anchor="end" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="700">Oct 2021</text>
+
+    <text x="28" y="170" fill="#9CA3AF">Tracked Public Code</text>
+    <text x="320" y="170" text-anchor="end" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="700">691.2 KB</text>
+  </g>
+
+  <line x1="354" y1="26" x2="354" y2="174" stroke="#30363D"/>
+
+  <!-- Center: Ring Indicator -->
+  <circle cx="436" cy="100" r="42" stroke="#21262D" stroke-width="7"/>
+  <circle cx="436" cy="100" r="42" stroke="#3FB950" stroke-width="7" stroke-linecap="round" class="ring-prog"/>
+  <text x="436" y="98" text-anchor="middle" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700">99.5%</text>
+  <text x="436" y="116" text-anchor="middle" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600">JS Public</text>
+
+  <line x1="518" y1="26" x2="518" y2="174" stroke="#30363D"/>
+
+  <!-- Right: Most Used Languages -->
+  <text x="546" y="34" fill="#3FB950" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700">
+    Most Used Languages
+  </text>
+
+  <rect x="546" y="64" width="328" height="9" rx="4.5" fill="#161B22"/>
+  <g clip-path="url(#tel-bar-d)">
+    <g class="lang-bars">
+      <rect x="546" y="64" width="317" height="9" fill="#3FB950"/>
+      <rect x="864" y="64" width="4" height="9" fill="#58A6FF"/>
+      <rect x="869" y="64" width="4" height="9" fill="#D29922"/>
+      <rect x="873" y="64" width="1" height="9" fill="#8B949E"/>
+    </g>
+    <rect x="546" y="64" width="54" height="9" fill="#F0F6FC" class="lang-glint"/>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+    <circle cx="552" cy="100" r="4.5" fill="#3FB950"/>
+    <text x="564" y="104" fill="#F0F6FC" font-weight="600">JavaScript 99.5%</text>
+
+    <circle cx="722" cy="100" r="4.5" fill="#58A6FF"/>
+    <text x="734" y="104" fill="#F0F6FC" font-weight="600">CSS 0.2%</text>
+
+    <circle cx="552" cy="128" r="4.5" fill="#D29922"/>
+    <text x="564" y="132" fill="#F0F6FC" font-weight="600">HTML 0.2%</text>
+
+    <circle cx="722" cy="128" r="4.5" fill="#8B949E"/>
+    <text x="734" y="132" fill="#F0F6FC" font-weight="600">Nix &lt;0.1%</text>
+  </g>
+
+  <text x="546" y="170" fill="#9CA3AF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11">
+    *Public repos only. React, Laravel &amp; Express live in private repos.
+  </text>
+</svg>

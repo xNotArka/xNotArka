@@ -1,0 +1,22 @@
+<svg width="900" height="86" viewBox="0 0 900 86" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer Wave - Light">
+  <defs>
+    <linearGradient id="ft-bg-l" x1="0" y1="0" x2="900" y2="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E3B2E"/>
+      <stop offset="50%" stop-color="#14533D"/>
+      <stop offset="100%" stop-color="#0D2F27"/>
+    </linearGradient>
+    <clipPath id="ft-clip-l">
+      <rect x="0" y="0" width="900" height="86" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#ft-clip-l)">
+    <rect x="0" y="0" width="900" height="86" fill="url(#ft-bg-l)"/>
+    <path d="M0 32 C 210 4, 460 56, 700 22 C 790 10, 855 20, 900 30 L 900 0 L 0 0 Z" fill="#09241C" opacity="0.55"/>
+    <text x="450" y="50" text-anchor="middle" fill="#E6F4EA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600">
+      xNotArka (@ziakholder) &middot; Indonesia (UTC+7)
+    </text>
+    <text x="450" y="69" text-anchor="middle" fill="#B7DFC7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+      Terima kasih sudah berkunjung &middot; Thanks for stopping by
+    </text>
+  </g>
+</svg>

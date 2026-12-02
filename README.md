@@ -1,126 +1,158 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/masthead-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/masthead-light.svg" />
-  <img src="./assets/masthead-light.svg" alt="xNotArka (@ziakholder) Profile Masthead" width="100%" />
-</picture>
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img src="./assets/hero-light.svg" alt="xNotArka (@ziakholder) Banner" width="100%" />
+  </picture>
 
-<p>
-  <a href="#about">About (ID / EN)</a>
-  &nbsp;&middot;&nbsp;
-  <a href="#domains">Bidang Proyek / Domains</a>
-  &nbsp;&middot;&nbsp;
-  <a href="#milestones">Pencapaian / Milestones</a>
-  &nbsp;&middot;&nbsp;
-  <a href="#languages">Bahasa &amp; Statistik</a>
-  &nbsp;&middot;&nbsp;
-  <a href="#repositories">Repositories</a>
-  &nbsp;&middot;&nbsp;
-  <a href="#stack">Stack &amp; Icons</a>
-</p>
+  <br /><br />
+
+  <p>
+    <img src="https://img.shields.io/badge/Focus-Web%20%26%20APIs-14533D?style=flat-square" alt="Focus: Web and APIs" />
+    <img src="https://img.shields.io/badge/Automation-Discord%20%26%20WhatsApp-1A7F37?style=flat-square" alt="Automation: Discord and WhatsApp" />
+    <img src="https://img.shields.io/badge/Location-Indonesia%20(UTC%2B7)-161B22?style=flat-square" alt="Location: Indonesia" />
+    <img src="https://img.shields.io/badge/Languages-ID%20%2F%20EN-161B22?style=flat-square" alt="Languages: Indonesian and English" />
+  </p>
+
+  <p>
+    <a href="#about">About (ID / EN)</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#activity">Contribution Activity</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#stack">Tech Stack</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#telemetry">GitHub Telemetry</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#work">Selected Work</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#connect">Connect</a>
+  </p>
+</div>
 
 <a id="about"></a>
 
-## Tentang Saya / About
+## About &amp; Mindset / Tentang Saya
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="54%" valign="top">
 
-**Bahasa Indonesia**
+**Bahasa Indonesia &amp; English**
 
-Saya **xNotArka** (`@ziakholder`), full-stack developer di Indonesia yang mengerjakan beragam proyek perangkat lunak, mulai dari aplikasi web, REST API gateway, sistem bot real-time, hingga perkakas developer.
+Saya **xNotArka** (`@ziakholder`), full-stack developer di Indonesia yang membangun aplikasi web, REST API gateway, sistem bot real-time, dan library open-source.
 
-Di sisi web, saya membangun antarmuka modern dengan **React**, **Vite**, dan **HTML/CSS**, serta aplikasi backend dan sistem manajemen berbasis **PHP / Laravel** dan **Express**.
+I build fast, reliable software across overlapping domains:
 
-Di sisi otomasi dan sistem real-time, saya mengembangkan bot Discord (musik via **Lavalink** / **NodeLink**, dashboard, dan **Prisma**), backend API dengan rate-limiting, serta pustaka open-source seperti [Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian).
+- **Web &amp; Frontend UI:** Antarmuka interaktif dengan **React**, **Vite**, **Framer Motion**, dan **HTML/CSS**, mulai dari situs portofolio hingga panel manajemen VPS.
+- **Backend &amp; APIs:** Sistem backend **PHP / Laravel** (QR &amp; Android wrapper) serta **Express REST API Gateway** dengan API key &amp; rate limiting.
+- **Bots &amp; Real-Time:** Bot Discord dengan dashboard web, **Prisma**, dan audio **Lavalink / NodeLink**, serta library WhatsApp **[Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian)**.
+- **Media &amp; Tooling:** Eksperimen motion programmatic (**Remotion**) dan aset 3D (**Blockbench**).
 
 </td>
-<td width="50%" valign="top">
+<td width="46%" valign="top">
 
-**English**
-
-I am **xNotArka** (`@ziakholder`), a full-stack developer in Indonesia building across web applications, REST API gateways, real-time bot systems, and developer tooling.
-
-On the web side, I create frontends with **React**, **Vite**, and **HTML/CSS**, alongside backend platforms and management systems in **PHP / Laravel** and **Express**.
-
-On the automation and real-time side, I build Discord systems (music playback via **Lavalink** / **NodeLink**, web dashboards, and **Prisma**), rate-limited API gateways, and open-source libraries such as [Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian).
+```json
+{
+  "name": "xNotArka",
+  "handle": "@ziakholder",
+  "location": "Indonesia (UTC+7)",
+  "languages": ["Bahasa Indonesia", "English"],
+  "focus": [
+    "Full-Stack Web (React, Vite, Laravel)",
+    "REST API Gateways (Express, Prisma)",
+    "Discord & Music Systems (Lavalink)",
+    "WhatsApp Tooling (Leaves-Guardian)"
+  ],
+  "status": "Open for collaboration"
+}
+```
 
 </td>
 </tr>
 </table>
 
----
+<a id="activity"></a>
 
-<a id="domains"></a>
+## Contribution Activity
 
-## Ruang Lingkup Proyek / Engineering Domains
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/domains-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/domains-light.svg" />
-  <img src="./assets/domains-light.svg" alt="xNotArka multi-domain engineering diagram" width="100%" />
-</picture>
-
----
-
-<a id="milestones"></a>
-
-## Pencapaian &amp; Pengalaman / Milestones
-
-| Bidang / Area | Pencapaian (ID) | Milestone (EN) |
-| :--- | :--- | :--- |
-| `Web & Frontend` | Membangun situs portofolio interaktif berbasis **React**, **Vite**, dan **Framer Motion**, serta halaman web statis dan panel manajemen VPS. | Built interactive portfolio sites with **React**, **Vite**, and **Framer Motion**, alongside static web showcases and VPS management panels. |
-| `Backend & APIs` | Merancang **REST API Gateway** berbasis Express dengan sistem API key &amp; rate limiter, serta sistem absensi sekolah berbasis **Laravel 13**, QR code, dan Android wrapper. | Engineered an Express **REST API Gateway** with API-key rate limiting, plus a **Laravel 13** attendance system with QR workflows and an Android wrapper. |
-| `Discord & Real-Time` | Mengembangkan bot Discord berskala besar dengan dashboard web, database **Prisma**, serta integrasi audio **Lavalink** dan **NodeLink**. | Built multi-feature Discord bots featuring a web dashboard, **Prisma** database layer, and **Lavalink** / **NodeLink** audio pipelines. |
-| `Open-Source Libraries` | Merilis [Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian) `v0.4.1` (Node.js ESM, `node --test`, pairing auth) lengkap dengan dokumentasi terpisah di [leavesguardian.enginelabs.my.id](https://leavesguardian.enginelabs.my.id/). | Shipped [Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian) `v0.4.1` (Node.js ESM, `node --test`, pairing auth) with dedicated docs at [leavesguardian.enginelabs.my.id](https://leavesguardian.enginelabs.my.id/). |
-| `2021 - Sekarang` | Aktif berkarya di GitHub sejak Oktober 2021 (`11` repository publik, `10` proyek orisinal, dan berbagai proyek privat di produksi). | Active on GitHub since October 2021 (`11` public repositories, `10` original projects, plus private production builds). |
-
----
-
-<a id="languages"></a>
-
-## Rata-rata Bahasa &amp; Statistik / Languages &amp; Metrics
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/metrics-light.svg" />
-  <img src="./assets/metrics-light.svg" alt="ziakholder Public Language Breakdown and GitHub Snapshot" width="100%" />
-</picture>
-
----
-
-<a id="repositories"></a>
-
-## Proyek Publik di GitHub / Public Repositories
-
-| Repository | Deskripsi (ID) | Description (EN) | Stack |
-| :--- | :--- | :--- | :--- |
-| [Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian) | Wrapper library Baileys ESM untuk otomasi WhatsApp dengan pemulihan sesi dan pairing code ([Docs](https://leavesguardian.enginelabs.my.id/)). | Modular ESM Baileys wrapper for WhatsApp automation with session recovery and pairing code support ([Docs](https://leavesguardian.enginelabs.my.id/)). | `Node.js` `JavaScript` |
-| [Leaves-Guardian-libs](https://github.com/ziakholder/Leaves-Guardian-libs) | Modul dan pustaka pendukung ekosistem Leaves-Guardian. | Supporting libraries and modules for the Leaves-Guardian ecosystem. | `Node.js` `JavaScript` |
-
-<sub>Proyek web, REST API, dan bot Discord lainnya saat ini dikelola di repository privat. / Web, REST API, and Discord bot projects are currently maintained in private repositories.</sub>
-
----
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg" />
+    <img src="./assets/activity-light.svg" alt="Contribution Activity Grid" width="100%" />
+  </picture>
+</div>
 
 <a id="stack"></a>
 
-## Bahasa &amp; Teknologi yang Dikuasai / Tech Stack
+## Tech Stack / Bahasa &amp; Teknologi
 
-<p>
+<div align="center">
+  <p><sub>Frontend, Web &amp; Runtime</sub></p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,nodejs,react,vite,express,php,laravel,prisma,html,css,git&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,nodejs,react,vite,express,php,laravel,prisma,html,css,git&theme=light" />
-    <img src="https://skillicons.dev/icons?i=js,nodejs,react,vite,express,php,laravel,prisma,html,css,git&theme=light" alt="JavaScript, Node.js, React, Vite, Express, PHP, Laravel, Prisma, HTML, CSS, Git" height="44" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,react,vite,html,css,nodejs&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,react,vite,html,css,nodejs&theme=light" />
+    <img src="https://skillicons.dev/icons?i=js,react,vite,html,css,nodejs&theme=light" alt="JavaScript, React, Vite, HTML, CSS, Node.js" height="44" />
   </picture>
-</p>
 
-| Frontend &amp; UI | Backend &amp; Data | Bots, Infra &amp; Tooling |
+  <br /><br />
+
+  <p><sub>Backend, Database &amp; Tooling</sub></p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=express,php,laravel,prisma,git&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=express,php,laravel,prisma,git&theme=light" />
+    <img src="https://skillicons.dev/icons?i=express,php,laravel,prisma,git&theme=light" alt="Express, PHP, Laravel, Prisma, Git" height="44" />
+  </picture>
+</div>
+
+<a id="telemetry"></a>
+
+## GitHub Telemetry &amp; Rata-rata Bahasa
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/telemetry-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/telemetry-light.svg" />
+    <img src="./assets/telemetry-light.svg" alt="xNotArka GitHub Telemetry and Most Used Languages" width="100%" />
+  </picture>
+</div>
+
+<a id="work"></a>
+
+## Selected Work &amp; Milestones / Karya Pilihan
+
+| Project | Deskripsi (ID &amp; EN) | Stack |
 | :--- | :--- | :--- |
-| `React` &amp; `Vite` | `Node.js` (`>= 18`) &amp; `Express` | `Lavalink` &amp; `NodeLink` |
-| `JavaScript` (ESM) | `PHP` (`8.3+`) &amp; `Laravel` | `@whiskeysockets/baileys` |
-| `HTML5` &amp; `CSS3` | `Prisma` &amp; REST APIs | `Git` &amp; `node --test` |
-| `Framer Motion` &amp; `Anime.js` | Rate Limiting &amp; Auth | `Remotion` &amp; `Blockbench` |
+| **[Leaves-Guardian](https://github.com/ziakholder/Leaves-Guardian)**<br /><sub>Public &middot; v0.4.1 &middot; [Docs](https://leavesguardian.enginelabs.my.id/)</sub> | Wrapper library Baileys v7 ESM untuk bot WhatsApp dengan pemulihan sesi, pairing code 8 karakter, dan privacy log.<br />*Modular Baileys v7 ESM wrapper featuring session recovery, 8-char pairing code, and log scrubbing.* | `Node.js` `JavaScript` `node --test` |
+| **[Leaves-Guardian-libs](https://github.com/ziakholder/Leaves-Guardian-libs)**<br /><sub>Public &middot; Ecosystem</sub> | Modul dan pustaka pendukung untuk menjaga arsitektur inti tetap modular.<br />*Supporting modules and helper libraries for the Leaves-Guardian ecosystem.* | `Node.js` `JavaScript` |
+| **REST API Gateway**<br /><sub>Private &middot; Backend Service</sub> | Gateway REST API dengan manajemen API key gratis/premium dan rate limiter.<br />*REST API gateway with tiered API-key management and request rate limiting.* | `Node.js` `Express` `Cheerio` |
+| **Discord Music &amp; Dashboard**<br /><sub>Private &middot; Bot &amp; Web Panel</sub> | Bot Discord multi-fitur dengan panel web, database Prisma, dan audio streaming.<br />*Multi-feature Discord bot with web dashboard, Prisma ORM, and audio pipelines.* | `Node.js` `Prisma` `Lavalink` |
+| **Web &amp; Attendance Systems**<br /><sub>Private &middot; Full-Stack Web</sub> | Portofolio interaktif React/Vite serta sistem absensi Laravel 13 dengan QR dan Android wrapper.<br />*Interactive React/Vite portfolios and a Laravel 13 QR attendance app with Android wrapper.* | `React` `Vite` `Laravel 13` `PHP` |
 
----
+<details>
+<summary>Lihat Ringkasan Pencapaian &amp; Teknologi Tambahan / View Milestones &amp; Extra Tooling</summary>
+<br />
 
-<sub>xNotArka (`@ziakholder`) &middot; <a href="https://github.com/ziakholder?tab=repositories">Lihat semua repository / View all repositories</a></sub>
+- **Active since Oct 2021:** Memelihara `11` repository publik (`10` karya orisinal) dan berbagai sistem privat di produksi.
+- **Extra Tooling:** `Framer Motion`, `Anime.js`, `NodeLink`, `Remotion`, dan `Blockbench`.
+- **Documentation:** Dokumentasi teknis Leaves-Guardian tersedia di [leavesguardian.enginelabs.my.id](https://leavesguardian.enginelabs.my.id/).
+
+</details>
+
+<a id="connect"></a>
+
+## Connect &amp; Support
+
+- **GitHub:** [github.com/ziakholder](https://github.com/ziakholder) ([All Repositories](https://github.com/ziakholder?tab=repositories))
+- **Documentation:** [leavesguardian.enginelabs.my.id](https://leavesguardian.enginelabs.my.id/)
+- **Availability:** Open for web development, REST API, and bot automation collaborations (Indonesia, UTC+7).
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img src="./assets/footer-light.svg" alt="xNotArka Footer" width="100%" />
+  </picture>
+</div>

@@ -1,0 +1,61 @@
+<svg width="900" height="126" viewBox="0 0 900 126" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Contribution Activity Grid - Light">
+  <defs>
+    <clipPath id="act-clip-l">
+      <rect x="16" y="14" width="868" height="98" rx="4"/>
+    </clipPath>
+    <style>
+      @keyframes snakeTravel {
+        0% { transform: translateX(-140px); }
+        100% { transform: translateX(920px); }
+      }
+      @keyframes snakeTravel2 {
+        0% { transform: translateX(920px); }
+        100% { transform: translateX(-140px); }
+      }
+      .snake-row-a { animation: snakeTravel 6.5s linear infinite; }
+      .snake-row-b { animation: snakeTravel2 8s linear infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .snake-row-a, .snake-row-b { animation: none; opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="899" height="125" rx="10" fill="#FFFFFF" stroke="#D0D7DE"/>
+
+  <g clip-path="url(#act-clip-l)">
+    <!-- Clean 5-row contribution grid backdrop -->
+    <g fill="#EBEDF0">
+      <rect x="20" y="18" width="860" height="14" rx="2" opacity="0.55"/>
+      <rect x="20" y="38" width="860" height="14" rx="2" opacity="0.55"/>
+      <rect x="20" y="58" width="860" height="14" rx="2" opacity="0.55"/>
+      <rect x="20" y="78" width="860" height="14" rx="2" opacity="0.55"/>
+      <rect x="20" y="98" width="860" height="14" rx="2" opacity="0.55"/>
+    </g>
+    <!-- Active commit blocks -->
+    <g fill="#9BE9A8">
+      <rect x="64" y="18" width="14" height="14" rx="2"/><rect x="148" y="38" width="14" height="14" rx="2"/><rect x="232" y="58" width="14" height="14" rx="2"/><rect x="316" y="18" width="14" height="14" rx="2"/><rect x="400" y="78" width="14" height="14" rx="2"/><rect x="484" y="38" width="14" height="14" rx="2"/><rect x="568" y="98" width="14" height="14" rx="2"/><rect x="652" y="58" width="14" height="14" rx="2"/><rect x="736" y="18" width="14" height="14" rx="2"/><rect x="820" y="78" width="14" height="14" rx="2"/>
+    </g>
+    <g fill="#40C463">
+      <rect x="84" y="38" width="14" height="14" rx="2"/><rect x="168" y="58" width="14" height="14" rx="2"/><rect x="252" y="78" width="14" height="14" rx="2"/><rect x="336" y="38" width="14" height="14" rx="2"/><rect x="420" y="58" width="14" height="14" rx="2"/><rect x="504" y="18" width="14" height="14" rx="2"/><rect x="588" y="78" width="14" height="14" rx="2"/><rect x="672" y="38" width="14" height="14" rx="2"/><rect x="756" y="58" width="14" height="14" rx="2"/><rect x="840" y="38" width="14" height="14" rx="2"/>
+    </g>
+    <g fill="#1A7F37">
+      <rect x="104" y="58" width="14" height="14" rx="2"/><rect x="272" y="38" width="14" height="14" rx="2"/><rect x="440" y="18" width="14" height="14" rx="2"/><rect x="608" y="58" width="14" height="14" rx="2"/><rect x="776" y="78" width="14" height="14" rx="2"/><rect x="860" y="58" width="14" height="14" rx="2"/>
+    </g>
+
+    <!-- Animated snake segments gliding across rows -->
+    <g class="snake-row-a">
+      <rect x="0" y="38" width="14" height="14" rx="3" fill="#9BE9A8"/>
+      <rect x="18" y="38" width="14" height="14" rx="3" fill="#40C463"/>
+      <rect x="36" y="38" width="14" height="14" rx="3" fill="#2EA043"/>
+      <rect x="54" y="38" width="14" height="14" rx="3" fill="#1A7F37"/>
+      <rect x="72" y="38" width="14" height="14" rx="3" fill="#115326"/>
+    </g>
+    <g class="snake-row-b">
+      <rect x="0" y="78" width="14" height="14" rx="3" fill="#115326"/>
+      <rect x="18" y="78" width="14" height="14" rx="3" fill="#1A7F37"/>
+      <rect x="36" y="78" width="14" height="14" rx="3" fill="#2EA043"/>
+      <rect x="54" y="78" width="14" height="14" rx="3" fill="#40C463"/>
+      <rect x="72" y="78" width="14" height="14" rx="3" fill="#9BE9A8"/>
+    </g>
+  </g>
+</svg>

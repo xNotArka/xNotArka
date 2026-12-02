@@ -1,0 +1,54 @@
+<svg width="900" height="206" viewBox="0 0 900 206" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="xNotArka Profile Hero - Light">
+  <defs>
+    <linearGradient id="hero-bg-l" x1="0" y1="0" x2="900" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E3B2E"/>
+      <stop offset="50%" stop-color="#14533D"/>
+      <stop offset="100%" stop-color="#0D2F27"/>
+    </linearGradient>
+    <linearGradient id="wave-l" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3FB950" stop-opacity="0.18"/>
+      <stop offset="50%" stop-color="#3FB950" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#3FB950" stop-opacity="0.18"/>
+    </linearGradient>
+    <clipPath id="hero-clip-l">
+      <rect x="0" y="0" width="900" height="206" rx="12"/>
+    </clipPath>
+    <style>
+      @keyframes traceSlide {
+        0% { transform: translateX(-160px); opacity: 0; }
+        20% { opacity: 1; }
+        80% { opacity: 1; }
+        100% { transform: translateX(300px); opacity: 0; }
+      }
+      .trace-bar { animation: traceSlide 4.5s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .trace-bar { animation: none; opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#hero-clip-l)">
+    <rect x="0" y="0" width="900" height="206" fill="url(#hero-bg-l)"/>
+    <!-- Subtle curved bottom wave -->
+    <path d="M0 156 C 210 198, 430 128, 660 168 C 770 186, 845 170, 900 154 L 900 206 L 0 206 Z" fill="#09241C" opacity="0.65"/>
+    <path d="M0 166 C 240 136, 490 196, 720 156 C 810 140, 865 152, 900 162 L 900 206 L 0 206 Z" fill="url(#wave-l)"/>
+
+    <!-- Centered Identity -->
+    <text x="450" y="84" text-anchor="middle" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" letter-spacing="-0.025em">
+      xNotArka
+    </text>
+
+    <!-- Animated accent line under name -->
+    <rect x="350" y="98" width="200" height="2" rx="1" fill="#3FB950" opacity="0.35"/>
+    <g clip-path="url(#hero-clip-l)">
+      <rect x="350" y="98" width="76" height="2" rx="1" fill="#7EE787" class="trace-bar"/>
+    </g>
+
+    <text x="450" y="128" text-anchor="middle" fill="#E6F4EA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="600">
+      Full-Stack Web &middot; REST APIs &middot; Automation Systems
+    </text>
+    <text x="450" y="152" text-anchor="middle" fill="#B7DFC7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+      @ziakholder &middot; Indonesia (UTC+7) &middot; Bahasa Indonesia &amp; English
+    </text>
+  </g>
+</svg>
