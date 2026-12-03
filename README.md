@@ -1,8 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-light.svg" alt="xNotArka Editorial Masthead" width="100%" />
-</picture>
+<img src="./assets/hero-banner.png" alt="xNotArka Editorial Hero Banner" width="100%" />
 
 <p align="center">
   <a href="#about">About (ID / EN)</a>
