@@ -24,20 +24,26 @@
 
 <table>
 <tr>
-<td width="54%" valign="top">
+<td width="56%" valign="top">
 
-**Bahasa Indonesia &amp; English**
+**Bahasa Indonesia**
 
 Saya **xNotArka** (`github.com/xNotArka`), developer di Indonesia yang membangun aplikasi web, aplikasi desktop, REST API, dan sistem otomasi real-time.
 
-I build software across web, desktop, and backend infrastructure:
+**English**
+
+I am **xNotArka**, a developer based in Indonesia building across web applications, desktop tooling, REST APIs, and real-time automation:
 
 - **Web &amp; Full-Stack:** Aplikasi web menggunakan **HTML**, **CSS**, **JavaScript**, **TypeScript**, **React**, **Next.js**, **Vite**, serta **PHP** dan **Laravel**.
 - **Desktop &amp; Systems:** Eksplorasi dan pengembangan aplikasi lintas platform dengan **Rust**, **Tauri**, dan **Java**.
 - **Backend &amp; Bots:** REST API berbasis **Node.js**, **Express**, dan **Prisma**, serta sistem real-time dan pustaka WhatsApp **[Leaves-Guardian](https://github.com/xNotArka/Leaves-Guardian)**.
 
 </td>
-<td width="46%" valign="top">
+<td width="44%" valign="top" align="center">
+
+<img src="./assets/mascot.png" alt="xNotArka Mascot" width="168" />
+
+<div align="left">
 
 ```json
 {
@@ -51,6 +57,8 @@ I build software across web, desktop, and backend infrastructure:
   "status": "Open for collaboration"
 }
 ```
+
+</div>
 
 </td>
 </tr>
