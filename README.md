@@ -1,18 +1,31 @@
-<img src="./assets/hero-banner.png" alt="xNotArka Editorial Hero Banner" width="100%" />
+<div align="center">
+  <img src="./assets/hero-banner.webp" alt="xNotArka Editorial Animated Banner" width="100%" />
 
-<p align="center">
-  <a href="#about">About (ID / EN)</a>
-  &nbsp;&middot;&nbsp;
-  <a href="#systems">Systems Flow</a>
-  &nbsp;&middot;&nbsp;
-  <a href="#stack">Tech Stack</a>
-  &nbsp;&middot;&nbsp;
-  <a href="#telemetry">Telemetry &amp; Ranking</a>
-  &nbsp;&middot;&nbsp;
-  <a href="#work">Public Project</a>
-  &nbsp;&middot;&nbsp;
-  <a href="#connect">Connect</a>
-</p>
+  <br /><br />
+
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=xNotArka&label=VIEWS&style=flat-square&color=14533D" alt="Profile Views" />
+    <a href="https://github.com/xNotArka?tab=followers"><img src="https://img.shields.io/github/followers/xNotArka?label=FOLLOWERS&style=flat-square&logo=github&color=14533D&labelColor=2D333B" alt="GitHub Followers" /></a>
+    <a href="https://leavesguardian.enginelabs.my.id/"><img src="https://img.shields.io/badge/DOCS-leavesguardian-14533D?style=flat-square&logo=readthedocs&logoColor=FFFFFF&labelColor=2D333B" alt="Leaves-Guardian Docs" /></a>
+    <a href="https://trakteer.id/xNotArka/gift"><img src="https://img.shields.io/badge/TRAKTEER-xNotArka-14533D?style=flat-square&logo=kofi&logoColor=F87171&labelColor=2D333B" alt="Trakteer" /></a>
+    <a href="https://sociabuzz.com/xnotarka"><img src="https://img.shields.io/badge/SOCIABUZZ-xnotarka-14533D?style=flat-square&logo=buymeacoffee&logoColor=7EE787&labelColor=2D333B" alt="SociaBuzz" /></a>
+    <a href="https://tako.id/xNotArka"><img src="https://img.shields.io/badge/TAKO-xNotArka-14533D?style=flat-square&logo=githubsponsors&logoColor=FBBF24&labelColor=2D333B" alt="Tako" /></a>
+  </p>
+
+  <p>
+    <a href="#about">About (ID / EN)</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#systems">Systems Flow</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#stack">Tech Stack</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#telemetry">Telemetry &amp; Ranking</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#work">Public Project</a>
+    &nbsp;&middot;&nbsp;
+    <a href="#connect">Connect</a>
+  </p>
+</div>
 
 <a id="about"></a>
 
@@ -20,7 +33,7 @@
 
 <table>
 <tr>
-<td width="56%" valign="top">
+<td width="52%" valign="top">
 
 **Bahasa Indonesia**
 
@@ -35,11 +48,13 @@ I am **xNotArka**, a developer based in Indonesia building across web applicatio
 - **Backend &amp; Bots:** REST API berbasis **Node.js**, **Express**, dan **Prisma**, serta sistem real-time dan pustaka WhatsApp **[Leaves-Guardian](https://github.com/xNotArka/Leaves-Guardian)**.
 
 </td>
-<td width="44%" valign="top" align="center">
+<td width="48%" valign="top">
 
-<img src="./assets/mascot.png" alt="xNotArka Mascot" width="168" />
-
-<div align="left">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-card-dark.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-card-light.webp" />
+  <img src="./assets/profile-card-light.webp" alt="xNotArka Profile Card" width="100%" />
+</picture>
 
 ```json
 {
@@ -53,8 +68,6 @@ I am **xNotArka**, a developer based in Indonesia building across web applicatio
   "status": "Open for collaboration"
 }
 ```
-
-</div>
 
 </td>
 </tr>
@@ -116,10 +129,11 @@ I am **xNotArka**, a developer based in Indonesia building across web applicatio
 
 <a id="connect"></a>
 
-## Connect &amp; Availability
+## Connect &amp; Support
 
 - **GitHub:** [github.com/xNotArka](https://github.com/xNotArka)
 - **Documentation:** [leavesguardian.enginelabs.my.id](https://leavesguardian.enginelabs.my.id/)
+- **Support:** [Trakteer](https://trakteer.id/xNotArka/gift) &middot; [SociaBuzz](https://sociabuzz.com/xnotarka) &middot; [Tako](https://tako.id/xNotArka)
 - **Availability:** Open for web, desktop, REST API, and automation collaborations (Indonesia, UTC+7).
 
 ---
